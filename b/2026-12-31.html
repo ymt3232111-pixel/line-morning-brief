@@ -1,0 +1,151 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>全球行情 2026-12-31</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{--bg:#f3f5f8;--paper:#ffffff;--ink:#18202b;--muted:#5b6676;--line:#dfe4ea;--zebra:#f6f8fa;--navy:#0f2a4a;--navy-ink:#ffffff;--navy-sub:#b9c8dc;--green:#1f6b4f;--green-ink:#ffffff;--green-soft:#e6f2ec;--up:#c62828;--dn:#1b7a3d;--flat:#5b6676;--na:#9aa3ae;--link:#16467a;--tag-bg:#fdecea;--tag-ink:#a12a20;--font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--font-num:"Roboto","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d131b;--paper:#141c26;--ink:#e4e9f0;--muted:#97a3b3;--line:#263242;--zebra:#18222e;--navy:#0b2340;--navy-ink:#f2f6fb;--navy-sub:#9fb3cc;--green:#1d5c45;--green-ink:#eaf6f0;--green-soft:#16302a;--up:#ff6b6b;--dn:#4cc77d;--flat:#97a3b3;--na:#5d6876;--link:#8cbcf2;--tag-bg:#3a1f1f;--tag-ink:#ff9b91;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d131b;--paper:#141c26;--ink:#e4e9f0;--muted:#97a3b3;--line:#263242;--zebra:#18222e;--navy:#0b2340;--navy-ink:#f2f6fb;--navy-sub:#9fb3cc;--green:#1d5c45;--green-ink:#eaf6f0;--green-soft:#16302a;--up:#ff6b6b;--dn:#4cc77d;--flat:#97a3b3;--na:#5d6876;--link:#8cbcf2;--tag-bg:#3a1f1f;--tag-ink:#ff9b91;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:14px;line-height:1.6;margin:0}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.brand{background:#ffffff;border-bottom:1px solid var(--line);padding:10px 16px}
+.brand .wrap{padding-inline:0;display:flex;align-items:center}
+.brand img{height:52px;width:auto;display:block}
+.mast{background:var(--navy);color:var(--navy-ink);padding:20px 16px 18px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px}
+.mast .wrap{padding-inline:0}
+.mast h1{margin:0;font-size:clamp(20px,4vw,28px);font-weight:900;letter-spacing:.02em;text-wrap:balance}
+.mast p{margin:6px 0 0;color:var(--navy-sub);font-size:13px}
+.mast p b{color:var(--navy-ink);font-weight:500}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px}
+.tabs button{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-weight:700;font-size:15px;padding:12px 16px;cursor:pointer;border-bottom:3px solid transparent}
+.tabs button[aria-selected="true"]{color:var(--green);border-bottom-color:var(--green)}
+main{padding-block:20px 8px}
+section.panel{display:flex;flex-direction:column;gap:22px}
+h2{font-size:17px;margin:0 0 8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 small{font-size:12px;font-weight:400;color:var(--muted)}
+.scroll{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:760px}
+thead th{background:var(--green);color:var(--green-ink);font-weight:700;font-size:12.5px;padding:8px 10px;text-align:right;white-space:nowrap}
+thead th:first-child{text-align:left;position:sticky;left:0;z-index:2}
+tbody th,tbody td{padding:7px 10px;border-top:1px solid var(--line);white-space:nowrap}
+tbody th{text-align:left;font-weight:500;position:sticky;left:0;background:var(--paper);z-index:1;min-width:150px}
+tbody tr:nth-child(even) th,tbody tr:nth-child(even) td{background:var(--zebra)}
+tbody th a{text-decoration:none}
+tbody th a:hover{text-decoration:underline}
+td{text-align:right;font-family:var(--font-num);font-variant-numeric:tabular-nums;font-size:13px}
+td.px{color:var(--ink);font-weight:500}
+td.up{color:var(--up)} td.dn{color:var(--dn)} td.flat{color:var(--flat)} td.na{color:var(--na)}
+.legend{font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+.legend .u{color:var(--up);font-weight:700}.legend .d{color:var(--dn);font-weight:700}
+.news{display:grid;gap:14px}
+article{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px;min-width:0}
+article .lab{display:inline-block;font-size:12px;font-weight:700;background:var(--navy);color:var(--navy-ink);padding:1px 8px;border-radius:3px}
+article .time{font-size:12px;color:var(--muted);margin-left:8px;font-family:var(--font-num)}
+article ul.pts{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:8px;max-width:78ch}
+article ul.pts li{font-size:15px;line-height:1.7;padding-left:1.4em;position:relative}
+article ul.pts li::before{content:"\27A2";position:absolute;left:0;top:0;color:var(--link)}
+article ul.pts b{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-skip-ink:none}
+@media (max-width:760px){.news article h3{font-size:18px}.news article ul.pts li{font-size:16.5px}}
+article h3{font-size:16px;margin:8px 0 6px;text-wrap:balance;line-height:1.45}
+article p{margin:0 0 8px;max-width:72ch}
+article .src{font-size:13px}
+.window{background:var(--green-soft);border-radius:6px;padding:10px 14px;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-block:16px 28px;font-size:11.5px;line-height:1.75;color:var(--muted)}
+footer p{margin:0;max-width:none}
+.rotate-tip{display:none;margin:0;padding:8px 12px;border-radius:6px;background:var(--green-soft);color:var(--ink);font-size:13px}
+@media (max-width:760px) and (orientation:portrait){.rotate-tip{display:block}}
+@media print{.rotate-tip{display:none!important}}
+</style>
+
+<div class="brand"><div class="wrap"><img src="logo.png" alt="富盛證券投資顧問股份有限公司"></div></div>
+<header class="mast"><div class="wrap">
+<h1>2026年12月31日 全球股債匯行情快搜</h1>
+<p>數據收盤日:<b>2026/12/30(三)</b> 各市場收盤 · 債券指數為 <b>12/30</b></p>
+</div></header>
+<nav class="tabs" aria-label="分頁"><div class="wrap" role="tablist">
+<button role="tab" id="tab-mkt" aria-controls="p-mkt" aria-selected="true">行情快搜</button>
+<button role="tab" id="tab-news" aria-controls="p-news" aria-selected="false">焦點新聞</button>
+</div></nav>
+<main class="wrap">
+<section class="panel" id="p-mkt" role="tabpanel" aria-labelledby="tab-mkt">
+<div class="legend"><span>漲跌幅單位 %;殖利率變動單位 bp</span><span><span class="u">紅</span>=上漲 <span class="d">綠</span>=下跌</span><span>點擊名稱可開啟 Investing.com 歷史報價</span></div>
+<p class="rotate-tip">提示:手機直式瀏覽時表格可左右滑動;將手機橫放,即可一次看到完整表格。</p>
+<div><h2>股市</h2><div class="scroll"><table>
+<thead><tr><th>指數</th><th>最新價格</th><th>近1日</th><th>近5日</th><th>1個月</th><th>3個月</th><th>6個月</th><th>年初迄今</th><th>近1年</th></tr></thead>
+<tbody><tr><th scope="row"><a href="https://hk.investing.com/indices/us-spx-500-historical-data" target="_blank" rel="noopener">S&amp;P 500</a></th><td class="px">7,331.44</td><td class="dn">-0.84</td><td class="up">+0.18</td><td class="dn">-0.18</td><td class="dn">-4.18</td><td class="dn">-2.24</td><td class="up">+7.10</td><td class="up">+6.31</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/us-30-historical-data" target="_blank" rel="noopener">道瓊工業</a></th><td class="px">49,962.51</td><td class="dn">-0.98</td><td class="up">+0.36</td><td class="dn">-1.69</td><td class="dn">-1.85</td><td class="dn">-4.50</td><td class="up">+3.95</td><td class="up">+3.30</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/nasdaq-composite-historical-data" target="_blank" rel="noopener">那斯達克</a></th><td class="px">24,729.82</td><td class="dn">-0.83</td><td class="dn">-0.07</td><td class="up">+1.02</td><td class="dn">-7.93</td><td class="dn">-5.66</td><td class="up">+6.40</td><td class="up">+5.60</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/phlx-semiconductor-historical-data" target="_blank" rel="noopener">費城半導體</a></th><td class="px">9,491.35</td><td class="dn">-1.49</td><td class="dn">-1.77</td><td class="up">+0.56</td><td class="dn">-24.84</td><td class="dn">-33.38</td><td class="up">+34.00</td><td class="up">+32.39</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/volatility-s-p-500-historical-data" target="_blank" rel="noopener">VIX</a></th><td class="px">16.82</td><td class="up">+8.17</td><td class="dn">-3.05</td><td class="dn">-23.02</td><td class="up">+2.94</td><td class="up">+2.25</td><td class="up">+12.51</td><td class="up">+17.38</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/s-p-tsx-composite-historical-data" target="_blank" rel="noopener">加拿大TSX綜合</a></th><td class="px">35,318.87</td><td class="dn">-0.60</td><td class="up">+1.04</td><td class="up">+1.05</td><td class="up">+0.24</td><td class="up">+1.33</td><td class="up">+11.38</td><td class="up">+10.83</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/stoxx-600-historical-data" target="_blank" rel="noopener">道瓊歐洲600</a></th><td class="px">663.04</td><td class="up">+0.16</td><td class="up">+1.92</td><td class="up">+2.97</td><td class="up">+4.43</td><td class="up">+3.32</td><td class="up">+11.96</td><td class="up">+11.96</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/uk-100-historical-data" target="_blank" rel="noopener">英國富時100</a></th><td class="px">10,948.63</td><td class="up">+0.03</td><td class="up">+1.82</td><td class="up">+2.37</td><td class="up">+3.23</td><td class="up">+4.30</td><td class="up">+10.24</td><td class="up">+10.24</td></tr><tr><th scope="row">德國DAX</th><td class="px">26,585.06</td><td class="up">+0.35</td><td class="up">+3.09</td><td class="up">+2.58</td><td class="up">+5.37</td><td class="up">+3.13</td><td class="up">+8.55</td><td class="up">+8.34</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/france-40-historical-data" target="_blank" rel="noopener">法國CAC40</a></th><td class="px">8,405.01</td><td class="up">+0.11</td><td class="up">+1.67</td><td class="up">+3.13</td><td class="up">+5.53</td><td class="up">+0.01</td><td class="up">+3.14</td><td class="up">+2.90</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/japan-ni225-historical-data" target="_blank" rel="noopener">日經225</a></th><td class="px">61,060.46</td><td class="up">+0.50</td><td class="up">+1.44</td><td class="up">+1.86</td><td class="dn">-10.61</td><td class="dn">-12.45</td><td class="up">+21.30</td><td class="up">+21.30</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/topix-historical-data" target="_blank" rel="noopener">東證</a></th><td class="px">3,981.45</td><td class="up">+0.63</td><td class="up">+2.10</td><td class="up">+1.66</td><td class="dn">-2.68</td><td class="dn">-2.05</td><td class="up">+16.79</td><td class="up">+16.79</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/aus-200-historical-data" target="_blank" rel="noopener">澳洲ASX200</a></th><td class="px">9,075.82</td><td class="dn">-0.02</td><td class="up">+1.24</td><td class="up">+0.80</td><td class="up">+2.40</td><td class="up">+2.53</td><td class="up">+3.29</td><td class="up">+3.29</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/hang-sen-40-historical-data" target="_blank" rel="noopener">香港恆生</a></th><td class="px">22,723.81</td><td class="up">+1.01</td><td class="up">+2.22</td><td class="dn">-0.78</td><td class="dn">-7.68</td><td class="dn">-0.69</td><td class="dn">-11.34</td><td class="dn">-12.11</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/singapore-straits-time-historical-data" target="_blank" rel="noopener">新加坡海峽</a></th><td class="px">4,858.02</td><td class="dn">-0.64</td><td class="up">+1.55</td><td class="dn">-2.62</td><td class="dn">-14.41</td><td class="dn">-6.05</td><td class="up">+4.56</td><td class="up">+4.56</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/msci-emerging-markets-historical-data" target="_blank" rel="noopener">MSCI新興市場</a></th><td class="px">1,464.58</td><td class="dn">-0.18</td><td class="dn">-0.02</td><td class="dn">-3.90</td><td class="dn">-14.09</td><td class="dn">-14.99</td><td class="up">+4.29</td><td class="up">+4.42</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/msci-em-asia-historical-data" target="_blank" rel="noopener">MSCI新興亞洲</a></th><td class="px">819.43</td><td class="dn">-0.13</td><td class="up">+1.01</td><td class="dn">-4.19</td><td class="dn">-15.53</td><td class="dn">-16.96</td><td class="up">+5.70</td><td class="up">+5.89</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/msci-em-emea-historical-data" target="_blank" rel="noopener">MSCI歐非中東</a></th><td class="px">256.33</td><td class="dn">-0.32</td><td class="up">+0.41</td><td class="dn">-0.46</td><td class="dn">-2.92</td><td class="dn">-1.14</td><td class="dn">-1.11</td><td class="dn">-1.13</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/msci-em-latin-america-historical-data" target="_blank" rel="noopener">MSCI新興拉美</a></th><td class="px">2,643.79</td><td class="dn">-0.56</td><td class="up">+0.17</td><td class="dn">-5.93</td><td class="dn">-13.01</td><td class="dn">-10.36</td><td class="dn">-2.42</td><td class="dn">-2.53</td></tr><tr><th scope="row"><a href="https://www.msci.com/indexes/index/899903/msci-ac-asia-pacific-ex-japan-index" target="_blank" rel="noopener">MSCI亞太(不含日本)</a></th><td class="px">758.10</td><td class="dn">-0.14</td><td class="up">+1.07</td><td class="dn">-3.69</td><td class="dn">-13.79</td><td class="dn">-14.50</td><td class="up">+4.97</td><td class="up">+4.99</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/csi300-historical-data" target="_blank" rel="noopener">滬深300</a></th><td class="px">3,950.52</td><td class="up">+0.98</td><td class="up">+0.54</td><td class="dn">-3.98</td><td class="dn">-9.34</td><td class="dn">-20.66</td><td class="dn">-14.67</td><td class="dn">-14.67</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/hang-seng-china-enterprises-historical-data" target="_blank" rel="noopener">香港國企</a></th><td class="px">7,732.12</td><td class="up">+1.12</td><td class="up">+1.99</td><td class="up">+0.30</td><td class="dn">-5.94</td><td class="up">+2.30</td><td class="dn">-13.26</td><td class="dn">-13.26</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/taiwan-weighted-historical-data" target="_blank" rel="noopener">台灣加權</a></th><td class="px">39,075.91</td><td class="up">+0.78</td><td class="up">+1.06</td><td class="dn">-4.97</td><td class="dn">-18.49</td><td class="dn">-15.28</td><td class="up">+34.91</td><td class="up">+34.91</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/kospi-historical-data" target="_blank" rel="noopener">韓國KOSPI</a></th><td class="px">5,177.80</td><td class="dn">-1.16</td><td class="up">+0.08</td><td class="dn">-1.22</td><td class="dn">-26.07</td><td class="dn">-35.98</td><td class="up">+22.87</td><td class="up">+20.14</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/sensex-historical-data" target="_blank" rel="noopener">印度SENSEX</a></th><td class="px">81,546.42</td><td class="dn">-0.77</td><td class="dn">-1.55</td><td class="dn">-4.09</td><td class="up">+12.51</td><td class="up">+6.63</td><td class="dn">-4.31</td><td class="dn">-4.31</td></tr><tr><th scope="row"><a href="https://hk.investing.com/indices/vn-historical-data" target="_blank" rel="noopener">越南VN</a></th><td class="px">1,574.46</td><td class="up">+0.18</td><td class="dn">-1.94</td><td class="dn">-4.73</td><td class="dn">-10.98</td><td class="dn">-15.35</td><td class="dn">-11.77</td><td class="dn">-11.77</td></tr></tbody></table></div></div>
+<div><h2>匯市與油金</h2><div class="scroll"><table>
+<thead><tr><th>項目</th><th>最新價格</th><th>近1日</th><th>近5日</th><th>1個月</th><th>3個月</th><th>6個月</th><th>年初迄今</th><th>近1年</th></tr></thead>
+<tbody><tr><th scope="row"><a href="https://hk.investing.com/indices/usdollar-historical-data" target="_blank" rel="noopener">美元指數</a></th><td class="px">106.98</td><td class="up">+0.55</td><td class="up">+0.82</td><td class="up">+2.48</td><td class="up">+5.45</td><td class="up">+5.73</td><td class="up">+8.81</td><td class="up">+8.90</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/eur-usd-historical-data" target="_blank" rel="noopener">歐元兌美元</a></th><td class="px">1.06</td><td class="dn">-0.26</td><td class="dn">-0.98</td><td class="dn">-2.61</td><td class="dn">-6.46</td><td class="dn">-7.21</td><td class="dn">-9.77</td><td class="dn">-9.77</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/aud-usd-historical-data" target="_blank" rel="noopener">澳幣兌美元</a></th><td class="px">0.65</td><td class="dn">-0.37</td><td class="dn">-0.74</td><td class="dn">-2.13</td><td class="dn">-6.84</td><td class="dn">-6.46</td><td class="dn">-3.01</td><td class="dn">-3.01</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/usd-jpy-historical-data" target="_blank" rel="noopener">美元兌日圓</a></th><td class="px">162.43</td><td class="dn">-0.20</td><td class="dn">-0.26</td><td class="dn">-1.71</td><td class="dn">-3.08</td><td class="up">+0.09</td><td class="dn">-3.51</td><td class="dn">-3.51</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/usd-cnh-historical-data" target="_blank" rel="noopener">美元兌離岸人民幣</a></th><td class="px">6.66</td><td class="dn">-0.15</td><td class="up">+0.30</td><td class="dn">-0.13</td><td class="up">+0.72</td><td class="up">+1.96</td><td class="up">+4.72</td><td class="up">+4.72</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/usd-twd-historical-data" target="_blank" rel="noopener">美元兌台幣</a></th><td class="px">33.09</td><td class="up">+0.14</td><td class="up">+0.05</td><td class="dn">-0.37</td><td class="dn">-3.77</td><td class="dn">-3.75</td><td class="dn">-5.04</td><td class="dn">-5.08</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/usd-zar-historical-data" target="_blank" rel="noopener">美元兌南非幣</a></th><td class="px">17.99</td><td class="up">+0.52</td><td class="dn">-1.44</td><td class="dn">-3.50</td><td class="dn">-8.71</td><td class="dn">-8.90</td><td class="dn">-7.94</td><td class="dn">-7.94</td></tr><tr><th scope="row"><a href="https://hk.investing.com/commodities/crude-oil-historical-data" target="_blank" rel="noopener">西德州原油</a></th><td class="px">76.36</td><td class="dn">-3.26</td><td class="dn">-4.93</td><td class="dn">-5.08</td><td class="dn">-9.20</td><td class="up">+14.20</td><td class="up">+35.77</td><td class="up">+35.77</td></tr><tr><th scope="row"><a href="https://hk.investing.com/currencies/xau-usd-historical-data" target="_blank" rel="noopener">黃金現貨</a></th><td class="px">3,525.35</td><td class="dn">-0.50</td><td class="dn">-3.26</td><td class="dn">-2.91</td><td class="dn">-15.31</td><td class="dn">-12.15</td><td class="dn">-18.49</td><td class="dn">-18.49</td></tr></tbody></table></div></div>
+<div><h2>債市 <small>殖利率 %,變動 bp</small></h2><div class="scroll"><table>
+<thead><tr><th>公債</th><th>殖利率</th><th>近1日</th><th>近5日</th><th>1個月</th><th>3個月</th><th>6個月</th><th>年初迄今</th><th>近1年</th></tr></thead>
+<tbody><tr><th scope="row">美國2年期公債</th><td class="px">4.85</td><td class="up">+0.67</td><td class="dn">-0.50</td><td class="up">+9.40</td><td class="dn">-3.54</td><td class="up">+67.93</td><td class="up">+137.86</td><td class="up">+140.32</td></tr><tr><th scope="row">美國10年期公債</th><td class="px">5.07</td><td class="up">+5.08</td><td class="up">+6.09</td><td class="up">+12.09</td><td class="dn">-21.05</td><td class="up">+60.92</td><td class="up">+90.74</td><td class="up">+95.25</td></tr><tr><th scope="row">美國30年期公債</th><td class="px">5.49</td><td class="up">+6.13</td><td class="up">+7.62</td><td class="up">+15.20</td><td class="dn">-14.28</td><td class="up">+53.45</td><td class="up">+64.22</td><td class="up">+67.88</td></tr><tr><th scope="row">英國10年期公債</th><td class="px">5.07</td><td class="dn">-0.50</td><td class="up">+1.70</td><td class="dn">-9.60</td><td class="dn">-35.40</td><td class="up">+31.30</td><td class="up">+59.10</td><td class="up">+57.20</td></tr><tr><th scope="row">德國10年期公債</th><td class="px">3.29</td><td class="up">+0.20</td><td class="up">+2.60</td><td class="up">+3.80</td><td class="dn">-29.90</td><td class="up">+42.70</td><td class="up">+43.20</td><td class="up">+43.20</td></tr><tr><th scope="row">法國10年期公債</th><td class="px">4.72</td><td class="up">+0.90</td><td class="up">+1.90</td><td class="up">+10.70</td><td class="dn">-13.30</td><td class="up">+107.20</td><td class="up">+116.00</td><td class="up">+116.00</td></tr></tbody></table></div></div>
+<div><h2>美銀美林(ICE BofA)債券指數報酬 % <small>資料日 2026/12/30</small></h2><div class="scroll"><table>
+<thead><tr><th>指數</th><th>近1日</th><th>本月迄今</th><th>本季迄今</th><th>年初迄今</th><th>近1年</th><th>近3年年化</th><th>近5年年化</th><th>近10年年化</th></tr></thead>
+<tbody><tr><th scope="row">美國公債</th><td class="dn">-0.01</td><td class="dn">-0.38</td><td class="up">+2.14</td><td class="dn">-0.65</td><td class="dn">-0.91</td><td class="up">+1.97</td><td class="dn">-0.78</td><td class="up">+1.17</td></tr><tr><th scope="row">美國MBS</th><td class="dn">-0.04</td><td class="dn">-0.36</td><td class="up">+2.74</td><td class="dn">-0.36</td><td class="dn">-0.53</td><td class="up">+3.04</td><td class="up">+0.27</td><td class="up">+1.42</td></tr><tr><th scope="row"><a href="https://fred.stlouisfed.org/series/BAMLCC0A0CMTRIV" target="_blank" rel="noopener">美國投資級債</a></th><td class="dn">-0.02</td><td class="dn">-0.27</td><td class="up">+1.86</td><td class="dn">-0.98</td><td class="dn">-1.24</td><td class="up">+3.12</td><td class="up">+0.15</td><td class="up">+2.75</td></tr><tr><th scope="row">歐洲投資級債</th><td class="up">+0.05</td><td class="up">+0.29</td><td class="up">+1.66</td><td class="up">+0.40</td><td class="up">+0.39</td><td class="up">+2.68</td><td class="up">+0.12</td><td class="up">+0.99</td></tr><tr><th scope="row"><a href="https://fred.stlouisfed.org/series/BAMLHYH0A0HYM2TRIV" target="_blank" rel="noopener">美國非投資級債</a></th><td class="dn">-0.10</td><td class="up">+0.29</td><td class="up">+0.34</td><td class="up">+0.38</td><td class="up">+0.40</td><td class="up">+5.62</td><td class="up">+3.49</td><td class="up">+4.96</td></tr><tr><th scope="row"><a href="https://fred.stlouisfed.org/series/BAMLHE00EHYITRIV" target="_blank" rel="noopener">歐洲非投資級債</a></th><td class="dn">-0.01</td><td class="up">+0.62</td><td class="up">+0.19</td><td class="up">+0.25</td><td class="up">+0.24</td><td class="up">+4.61</td><td class="up">+2.57</td><td class="up">+3.40</td></tr><tr><th scope="row">新興市場本地債</th><td class="dn">-0.24</td><td class="dn">-0.65</td><td class="dn">-2.20</td><td class="dn">-1.99</td><td class="dn">-1.94</td><td class="up">+4.07</td><td class="up">+1.83</td><td class="up">+3.32</td></tr><tr><th scope="row">新興市場主權債</th><td class="dn">-0.16</td><td class="dn">-0.75</td><td class="dn">-0.48</td><td class="dn">-3.23</td><td class="dn">-3.24</td><td class="up">+4.80</td><td class="up">+0.75</td><td class="up">+2.69</td></tr><tr><th scope="row"><a href="https://fred.stlouisfed.org/series/BAMLEMCBPITRIV" target="_blank" rel="noopener">新興市場公司債</a></th><td class="dn">-0.04</td><td class="dn">-0.32</td><td class="dn">-0.06</td><td class="dn">-1.35</td><td class="dn">-1.40</td><td class="up">+4.64</td><td class="up">+1.06</td><td class="up">+2.98</td></tr></tbody></table></div></div>
+</section>
+<section class="panel" id="p-news" role="tabpanel" aria-labelledby="tab-news" hidden>
+<div class="news">
+<article><span class="lab">美國</span>
+<h3>Fed會議紀要偏鷹,兩名官員曾考慮一次升息2碼</h3>
+<ul class="pts"><li><b>Fed公布12月會議紀要,所有官員都支持當月升息1碼,幾乎全體認為未來仍有必要進一步升息,兩名官員甚至曾考慮一次升息2碼。</b>多數官員認為通膨回落進展已陷入停滯,數名官員因投資需求強勁及生產力成長上調中性利率估計;<b>點陣圖中位數顯示2027年將再升息2碼,18名官員中有8人預期升息3碼</b>。利率期貨顯示,市場押注Fed明年1月及3月各升息1碼。</li></ul></article>
+<article><span class="lab">美國</span>
+<h3>Fed紀要釋鷹訊,道瓊跌0.98%失守5萬點大關</h3>
+<ul class="pts"><li><b>美股週三三大指數連三日收黑,道瓊工業跌0.98%收49,962.51點,失守5萬點大關,S&amp;P 500跌0.84%、那斯達克跌0.83%。</b>Fed紀要強化升息預期,加上AI資安風險升溫,費城半導體跌1.49%;資安股逆勢走強,<b>CrowdStrike、Palo Alto Networks等漲約3%</b>。S&amp;P 500的12月累計由正轉負,但三大指數全年仍有望連四年收紅。</li></ul></article>
+<article><span class="lab">歐洲</span>
+<h3>資金輪動撐盤,歐洲600連九紅逼近歷史高點</h3>
+<ul class="pts"><li><b>歐股週三連續第九個交易日上漲,道瓊歐洲600指數漲0.16%收663.04點,距11月歷史高點664.14點僅一步之遙。</b>德國DAX漲0.35%、法國CAC40漲0.11%,油價回落帶動旅遊休閒類股上漲0.7%。<b>資金自估值偏高的美國科技股轉向科技權重較低的歐股</b>,XTB英國研究主管Kathleen Brooks指出,看好歐企2027年獲利、強勢美元也有助出口,趨勢可望延續到明年。</li></ul></article>
+<article><span class="lab">日本</span>
+<h3>日經封關漲0.50%,年末收盤首度站上6萬點</h3>
+<ul class="pts"><li><b>東京股市週三封關,日經225指數上漲0.50%收61,060.46點,年末收盤首度站上6萬點,全年漲幅21.30%,連兩年刷新紀錄。</b>東證指數收3,981.45點,也創歲末新高。今年AI行情帶動軟銀集團、愛德萬測試等高價股走強,<b>但日經6月創72,366點新高後大幅回落,全年高低點相差逾2萬點</b>。三井住友DS資產管理分析師市川雅浩總結,這一年受到AI行情牽動。</li></ul></article>
+<article><span class="lab">韓國</span>
+<h3>記憶體股本季重挫,KOSPI恐寫26年來最差單季</h3>
+<ul class="pts"><li><b>韓股週三封關,KOSPI指數下跌1.16%收5,177.80點,三星電子本季跌幅擴大至34%,恐創2000年以來最差單季。</b>市場對AI信心轉弱、記憶體價格走低,分析師下修三星與SK海力士2027、2028年獲利預估;<b>KOSPI自9月底以來下跌25%,為全球主要指數中表現最差</b>。eToro分析師Josh Gilbert表示,不到3倍的預估本益比看似便宜,但前提是獲利得達到預期。</li></ul></article>
+
+</div>
+</section>
+<footer><p>富盛證券投資顧問股份有限公司 (102)金管投顧新字019 號。臺北總公司：臺北市信義區松德路171 號9 樓；(02)2728-3222。台中分公司：台中市市政北一路77 號14 樓之11；(04)2251-3477。高雄分公司：高雄市苓雅區四維四路7號 003樓3R16室。本報告所載係根據各項市場資訊加以整理匯集及研究分析，僅供參考，本公司不保證其正確性及完整性。內容如涉及有價證券或金融商品相關記載或說明，並不構成要約、招攬、宣傳、建議推薦買賣等任何形式之表示，投資人如參考本報告進行相關投資或交易，應自行承擔所有損益，本公司不負任何法律責任。非經本公司同意，不得將本報告內容之一部或全部加以複製、轉載或散佈。本文所提及之個股，僅供舉例之用，不代表本基金之必然持股，亦不代表任何金融商品之推介或建議。富盛證券投顧為M&amp;G系列基金及先機環球基金總代理【富盛證券投顧獨立經營管理】</p></footer>
+</main>
+<script type="text/plain" id="share-text">📊 三秒看懂市場｜2026/12/31
+
+1⃣ 主要新聞
+Fed會議紀要偏鷹,幾乎全體官員認為仍需進一步升息,兩名官員曾考慮一次升息2碼,道瓊跌0.98%失守5萬點;歐洲600連九紅、逼近歷史高點;日經封關漲0.50%,年末收盤首度站上6萬點;韓股KOSPI跌1.16%,記憶體股本季重挫。
+
+2⃣ 美股
+S&P 500 -0.84%｜7,331.44
+NASDAQ -0.83%｜24,729.82
+費城半導體 -1.49%｜9,491.35
+
+3⃣ 歐股
+歐洲600 +0.16%｜663.04
+德國DAX +0.35%｜26,585.06
+法國CAC +0.11%｜8,405.01
+
+4⃣ 亞股
+日經 +0.50%｜61,060.46
+台股 +0.78%｜39,075.91
+韓股 -1.16%｜5,177.80
+
+5⃣ 美債
+10年期殖利率 +5.08bp 至 5.07%
+
+6⃣ 黃金、油價、美元指數
+黃金 -0.50%｜3,525美元
+原油 -3.26%｜76.36美元
+美元指數 +0.55%｜106.98
+
+──────────
+
+📌 今天市場主軸
+「Fed紀要偏鷹＋AI資安疑慮,美股連三黑」Fed紀要顯示2027年仍要升息,10年期美債殖利率升5.08bp至5.07%,美元指數漲0.55%,道瓊跌0.98%失守5萬點、費城半導體跌1.49%;資金轉向歐股,歐洲600連九紅。西德州原油跌3.26%、黃金跌0.50%。留意年底資金調整與Fed 1月升息預期。🦅📉💵🌍</script>
+<script>
+(function(){var tabs=[["tab-mkt","p-mkt","mkt"],["tab-news","p-news","news"]];
+function show(k){tabs.forEach(function(t){var on=t[2]===k;document.getElementById(t[0]).setAttribute("aria-selected",on?"true":"false");document.getElementById(t[1]).hidden=!on;});}
+tabs.forEach(function(t){document.getElementById(t[0]).addEventListener("click",function(){show(t[2])})});
+var h=(location.hash||"").replace("#","");if(h==="news"||h==="mkt"){show(h)}})();
+</script>
+
+</body></html>
